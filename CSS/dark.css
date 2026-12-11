@@ -1,0 +1,222 @@
+/* ==========================================
+   Learning Insight
+   Dark Theme
+========================================== */
+
+body.dark {
+    --background: #12141a;
+    --section: #171b23;
+    --surface: #242b38;
+
+    --text: #f1f5f9;
+    --text-light: #cbd5e1;
+
+    --primary: #60a5fa;
+    --primary-dark: #3b82f6;
+
+    --border: #364054;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+
+    background: var(--background);
+    color: var(--text);
+}
+
+/* ==========================================
+   Header & Navigation
+========================================== */
+
+body.dark header {
+    background: #171b23;
+    border-bottom: 1px solid var(--border);
+}
+
+body.dark .logo {
+    color: var(--primary);
+}
+
+body.dark nav a {
+    color: var(--text);
+}
+
+body.dark nav a:hover,
+body.dark nav a.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+body.dark .toolbar button {
+    background: #242b38;
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+body.dark .toolbar button:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* ==========================================
+   Hero
+========================================== */
+
+body.dark #hero,
+body.dark #page-hero,
+body.dark .hero-gradient {
+    background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #0f172a
+    );
+}
+
+body.dark #hero h1,
+body.dark #page-hero h1 {
+    color: #93c5fd;
+}
+
+/* ==========================================
+   Cards & Content Boxes
+========================================== */
+
+body.dark .card,
+body.dark .feature-card,
+body.dark .article-card,
+body.dark .assessment-card,
+body.dark .story-box {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+body.dark .card:hover {
+    background: #2a3242;
+    border-color: var(--primary);
+}
+
+body.dark .quote-box,
+body.dark .info-box {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--primary);
+    box-shadow: var(--shadow);
+}
+
+body.dark .info-box {
+    background: #1d283a;
+    border-left: 6px solid var(--primary);
+}
+
+body.dark .quote-box hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 1rem 0;
+}
+
+/* ==========================================
+   Buttons & Filters
+========================================== */
+
+body.dark .btn-primary,
+body.dark a.btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+body.dark .btn-primary:hover,
+body.dark a.btn-primary:hover {
+    background: #3b82f6;
+    color: #ffffff;
+}
+
+body.dark .btn-secondary,
+body.dark a.btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+body.dark .btn-secondary:hover,
+body.dark a.btn-secondary:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+body.dark .filter {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+body.dark .filter:hover,
+body.dark .filter.active {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* ==========================================
+   Article Reader (Markdown)
+========================================== */
+
+body.dark #article-content blockquote {
+    background: rgba(96, 165, 250, 0.12);
+    border-left-color: var(--primary);
+    color: var(--text);
+}
+
+body.dark #article-content th,
+body.dark #article-content td {
+    border-color: var(--border);
+}
+
+body.dark #article-content th {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+body.dark #article-content code {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.15rem 0.35rem;
+    border-radius: 4px;
+}
+
+body.dark #article-content pre {
+    background: #0f172a;
+    border: 1px solid var(--border);
+}
+
+body.dark #article-content pre code {
+    background: transparent;
+    padding: 0;
+    color: #f8fafc;
+}
+
+body.dark #article-content hr {
+    border: none;
+    border-top: 1px solid var(--border);
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+body.dark footer {
+    background: #0b0f17;
+    color: #cbd5e1;
+    border-top: 1px solid var(--border);
+}
+
+/* ==========================================
+   Links
+========================================== */
+
+body.dark a {
+    color: #93c5fd;
+}
+
+body.dark a:hover {
+    color: #bfdbfe;
+}

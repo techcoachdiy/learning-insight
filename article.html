@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Educational Articles | Learning Insight</title>
+
+    <meta name="description"
+          content="Educational articles on Mathematics, Physics, Python and Education.">
+
+    <link rel="icon" href="icons/favicon.ico">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/article.css">
+    <link rel="stylesheet" href="css/dark.css">
+
+    <!-- Markdown parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main>
+
+<!-- ==========================================
+     Shared Hero (switches between List & Reader)
+========================================== -->
+
+<section id="page-hero">
+
+    <div class="container">
+
+        <!-- List View Hero Content -->
+        <div id="articles-hero-content">
+
+            <h1 data-i18n="articles_page_title">
+
+                Educational Articles
+
+            </h1>
+
+            <p class="tagline" data-i18n="articles_page_tagline">
+
+                Learn with understanding.
+
+            </p>
+
+            <p data-i18n="articles_page_intro">
+
+                Explore ideas in Mathematics,
+                Physics, Python and Education.
+
+                Our articles are written for students,
+                parents, educators and lifelong learners.
+
+            </p>
+
+        </div>
+
+        <!-- Reader View Hero Content -->
+        <div id="article-reader-hero-content" style="display: none;">
+
+            <p>
+
+                <a href="article.html" id="backToArticles" data-i18n="back_to_articles">
+
+                ← Back to Articles
+
+                </a>
+
+            </p>
+
+            <h1 id="article-title">
+
+                Loading...
+
+            </h1>
+
+            <p id="article-meta" class="tagline">
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     List View Sections (when no ?slug=)
+========================================== -->
+
+<div id="articles-list-sections">
+
+    <!-- Category Filters -->
+    <section id="article-filters">
+
+        <div class="container">
+
+            <h2 data-i18n="browse_category">
+
+                Browse by Category
+
+            </h2>
+
+            <div class="filter-buttons">
+
+                <button
+                    class="filter active"
+                    data-subject="all"
+                    data-i18n="filter_all">
+
+                    All
+
+                </button>
+
+                <button
+                    class="filter"
+                    data-subject="education"
+                    data-i18n="filter_education">
+
+                    Education
+
+                </button>
+
+                <button
+                    class="filter"
+                    data-subject="mathematics"
+                    data-i18n="filter_mathematics">
+
+                    Mathematics
+
+                </button>
+
+                <button
+                    class="filter"
+                    data-subject="physics"
+                    data-i18n="filter_physics">
+
+                    Physics
+
+                </button>
+
+                <button
+                    class="filter"
+                    data-subject="python"
+                    data-i18n="filter_python">
+
+                    Python
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Article Cards -->
+    <section id="article-list">
+
+        <div class="container">
+
+            <div class="card-grid" id="articleCards">
+
+                <!-- articleList.js inserts cards here -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Coming Soon -->
+    <section id="coming-soon">
+
+        <div class="container">
+
+            <h2 data-i18n="growing_library">
+
+                Growing Library
+
+            </h2>
+
+            <p data-i18n="growing_library_text">
+
+                New articles will be added regularly
+                as Learning Insight continues to grow.
+
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<!-- ==========================================
+     Reader View Section (when ?slug= is present)
+========================================== -->
+
+<div id="article-reader-sections" style="display: none;">
+
+    <section id="article-content-section">
+
+        <div class="container">
+
+            <article id="article-content" class="markdown-body">
+
+                <p>Loading article...</p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</div>
+
+</main>
+
+<div id="footer"></div>
+<span id="year"></span>
+
+<script>
+    (function () {
+        const hasSlug = new URLSearchParams(window.location.search).has("slug");
+        const listHero = document.getElementById("articles-hero-content");
+        const listSections = document.getElementById("articles-list-sections");
+        const readerHero = document.getElementById("article-reader-hero-content");
+        const readerSections = document.getElementById("article-reader-sections");
+
+        if (hasSlug) {
+            if (listHero) listHero.style.display = "none";
+            if (listSections) listSections.style.display = "none";
+            if (readerHero) readerHero.style.display = "block";
+            if (readerSections) readerSections.style.display = "block";
+        } else {
+            if (listHero) listHero.style.display = "block";
+            if (listSections) listSections.style.display = "block";
+            if (readerHero) readerHero.style.display = "none";
+            if (readerSections) readerSections.style.display = "none";
+        }
+    })();
+</script>
+
+<script src="js/app.js"></script>
+<script src="js/language.js"></script>
+<script src="js/articleList.js"></script>
+<script src="js/article.js"></script>
+
+</body>
+
+</html>

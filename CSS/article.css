@@ -1,0 +1,204 @@
+/* ==========================================
+   Article Layout
+========================================== */
+
+#article-content-section {
+
+    padding: 3rem 0;
+
+}
+
+#article-content {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    font-size: 1.08rem;
+
+}
+
+
+/* ==========================================
+   Typography
+========================================== */
+
+#article-content h1,
+#article-content h2,
+#article-content h3,
+#article-content h4 {
+
+    margin-top: 2rem;
+
+    margin-bottom: 1rem;
+
+    line-height: 1.3;
+
+}
+
+#article-content p {
+
+    margin-bottom: 1.2rem;
+
+}
+
+#article-content ul,
+#article-content ol {
+
+    margin: 1rem 0 1rem 2rem;
+
+}
+
+#article-content li {
+
+    margin-bottom: .5rem;
+
+}
+
+
+/* ==========================================
+   Images
+========================================== */
+
+#article-content img {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+    margin: 2rem auto;
+
+    border-radius: 10px;
+
+}
+
+
+/* ==========================================
+   Blockquotes
+========================================== */
+
+#article-content blockquote {
+
+    border-left: 5px solid var(--primary-color, #3b82f6);
+
+    padding: 1rem;
+
+    margin: 2rem 0;
+
+    background: rgba(0,0,0,.04);
+
+    font-style: italic;
+
+}
+
+
+/* ==========================================
+   Tables
+========================================== */
+
+#article-content table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin: 2rem 0;
+
+}
+
+#article-content th,
+#article-content td {
+
+    border: 1px solid #ddd;
+
+    padding: .75rem;
+
+}
+
+#article-content th {
+
+    background: rgba(0,0,0,.05);
+
+}
+
+
+/* ==========================================
+   Code
+========================================== */
+
+#article-content pre {
+
+    overflow-x: auto;
+
+    padding: 1rem;
+
+    border-radius: 8px;
+
+    background: #272822;
+
+}
+
+#article-content pre code {
+
+    color: #fff;
+
+}
+
+#article-content code {
+
+    font-family: Consolas, monospace;
+
+}
+
+
+/* ==========================================
+   Links
+========================================== */
+
+#article-content a {
+
+    text-decoration: underline;
+
+}
+
+
+/* ==========================================
+   Horizontal Rule
+========================================== */
+
+#article-content hr {
+
+    margin: 3rem 0;
+
+}
+
+
+/* ==========================================
+   Meta
+========================================== */
+
+#article-meta {
+
+    opacity: .75;
+
+    margin-top: .5rem;
+
+}
+/* ==========================================
+   Markdown Headings
+========================================== */
+
+#article-content h1,
+#article-content h2,
+#article-content h3,
+#article-content h4,
+#article-content h5,
+#article-content h6 {
+
+    text-align: left;
+
+}

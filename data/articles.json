@@ -1,0 +1,73 @@
+[
+    {
+        "slug": "gcse-vs-american-gr-9-and-10-math",
+        "subject": "education",
+        "title_en": "GCSE vs American Gr 9 and 10 math",
+        "title_zh": "英制GCSE對美制九和十年級的數學比較",
+        "summary_en": "Understanding why different mathematics curricula are designed differently and what parents should know.",
+        "summary_zh": "了解不同數學課程設計背後的原因，以及家長應該知道的重點。",
+        "date": "2026-07-01",
+        "featured": true
+    },
+    {
+        "slug": "essential-concepts-in-k-12-mathematics",
+        "subject": "education",
+        "title_en": "Essential Concepts in K–12 Mathematics: A Research-Informed Overview",
+        "title_zh": "K–12 數學核心概念與學習進程：基於教育研究的綜合概述",
+        "summary_en": "This document summarizes the major conceptual stages of K–12 mathematics identified by mathematics education research and widely adopted curriculum frameworks.",
+        "summary_zh": "本文件整理了數學教育研究及主流課程架構所共同認可的 幼兒園至高中數學主要概念發展階段。",
+        "date": "2026-07-26",
+        "featured": true
+    },
+    {
+        "slug": "essential-concepts-in-k-12-science",
+        "subject": "education",
+        "title_en": "Critical Concepts and Learning Progression in K–12 Integrated Science",
+        "title_zh": "綜合科學核心概念與學習進程：基於教育研究的整合架構",
+        "summary_en": "Integrated science views scientific knowledge as an interconnected body of ideas rather than a collection of separate disciplines.",
+        "summary_zh": "綜合科學將科學視為一個彼此相互連結的知識體系，而非物理、化學、生物、地球與太空科學等彼此獨立的學科。",
+        "date": "2026-07-26",
+        "featured": true
+    },
+    {
+        "slug": "why-students-struggle-with-fractions",
+        "subject": "mathematics",
+        "title_en": "Why Students Struggle with Fractions",
+        "title_zh": "為什麼學生容易在分數上遇到困難？",
+        "summary_en": "Explore the conceptual reasons many students find fractions challenging.",
+        "summary_zh": "探討許多學生在理解分數概念時所遇到的困難。",
+        "date": "2026-07-01",
+        "featured": true
+    },
+    {
+        "slug": "learning-physics-through-daily-life",
+        "subject":"physics",
+        "title_en":"Learning Physics Through Daily Life",
+        "title_zh":"從生活中學習物理",
+        "summary_en": "Explore the conceptual reasons many students find fractions challenging.",
+        "summary_zh": "探討許多學生在理解分數概念時所遇到的困難。",
+        "date":"2026-07-01",
+        "featured": true 
+    },
+    {
+        "slug":"understanding-loops",
+        "subject":"python",
+        "title_en":"Understanding Loops",
+        "title_zh":"理解Python迴圈",
+        "summary_en": "Explore the conceptual reasons many students find fractions challenging.",
+        "summary_zh": "探討許多學生在理解分數概念時所遇到的困難。",
+        "date":"2026-07-01",
+        "featured": true
+    },
+
+    {
+        "slug":"Why Different Math Curricula Look Different",
+        "subject":"education",
+        "title_en":"Why Different Math Curricula Look Different",
+        "title_zh":"Why Different Math Curricula Look Different",
+        "summary_en":"Parents often assume...",
+        "summary_zh":"Parents often assume...",
+        "date":"2026-07-10",
+        "featured": true
+    }
+]

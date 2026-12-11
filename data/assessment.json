@@ -1,0 +1,75 @@
+[
+     {
+        "subject":"mathematics",
+        "topic_en": "Decimal Place Value and its replationship with power of 10",
+        "topic_zh": "小數及其和十的關係",
+        "description_en": "Check your understanding of decimal place value.",
+        "description_zh": "檢視你對小數及其和十進制倍數關係。",
+        "url":"https://script.google.com/macros/s/AKfycbxyo82a4vKOYEB97eHOgvhhsmKg0yI4E4OW2jL0WRbYA2Ncley3UL6wG_5Cz09O8HFf/exec"
+    },
+    {
+        "subject":"mathematics",
+        "topic_en": "Quadratic Functions",
+        "topic_zh": "二次函數",
+        "description_en": "Check your understanding of quadratic functions.",
+        "description_zh": "檢視你對二次函數概念的理解。",
+        "url":"https://script.google.com/macros/s/AKfycbyae_hTQFojA_8ePsDI1O7BUtI0824hLJFiO_BIsnpExOmVEw04kteqWIF3WxftgVfW/exec"
+    },
+    {
+        "subject":"mathematics",
+        "topic_en": "Advanced Radicals and Rational Exponents",
+        "topic_zh": "進階根式與有理數指數",
+        "description_en": "Explore your understanding of advanced radicals and rational exponents..",
+        "description_zh": "檢視你對進階根式與有理數指數概念的理解。",
+        "url":"https://script.google.com/macros/s/AKfycbwwLQ_NHS-Z-Ois-pMyUUaGBmj-R9Zd5pD8FDUpcox65YKx7qztzHCGXn9kMnOy9lX2/exec"
+    },
+
+    {
+        "subject": "physics",
+        "topic_en": "Kinematics",
+        "topic_zh": "運動學",
+        "description_en": "Assess your understanding of motion, forces and energy.",
+        "description_zh": "...",
+        "url": "https://script.google.com/macros/s/AKfycbx9gqoo2-LE9yvCjCgFdjovw9M27fhMS3LZSg5mmVdPYh3scjSwDyoUZ7s7mW5Mb7aU/exec"
+    },
+     {
+        "subject": "physics",
+        "topic_en": "Waves and Oscillations",
+        "topic_zh": "波動與振盪",
+        "description_en": "Diagnosing conceptual understanding and analytical reasoning in SHM, damping and resonance, progressive wave graphs, interference, diffraction, and stationary waves.",
+        "description_zh": "診斷學生在簡諧運動、阻尼與共振、行進波圖形與相位差、干涉與繞射光柵以及駐波諧波上的迷思概念與推理能力。",
+        "url": "https://script.google.com/macros/s/AKfycbyUtQOOnNooBqleWylUh4RlQ0QgXsEF4wwc36JLdLKsT_BP-parVbYRbOsQ_5JvQ053DA/exec"
+    },
+    {
+        "subject": "physics",
+        "topic_en": "EM Field",
+        "topic_zh": "電磁場",
+        "description_en": "Review concepts involving electric fields, potential, magnetic forces, and Faraday-Lenz induction.",
+        "description_zh": "...",
+        "url": "https://script.google.com/macros/s/AKfycbz2pssSJAUS1dvKbzRuC8kZ97kif6c2G4DCj1rR-bZuVW-A8LzoX6fmE63H1WgiD5E3uw/exec"
+    },
+    {
+        "subject": "python",
+        "topic_en": "Python Logic: Fundamental",
+        "topic_zh": "邏輯思維：基礎篇",
+        "description_en": "Building logical thinking through simple Python rules—no coding experience needed! Focus on step-by-step order, state tracking, branching, and repetition.",
+        "description_zh": "透過簡單的 Python 規則培養邏輯思考——不需要學寫程式！聚焦在步驟順序、數值狀態追蹤、條件分支與重複規則。",
+        "url": "https://script.google.com/macros/s/AKfycbxPOUni4qMRCpNa8hAAfkzB04uFbrvwEe1QdLbcunf54aDvm8s6Rc6HCW7NaToQr5IF/exec"
+    },
+        {
+        "subject": "python",
+        "topic_en": "Python Logic: Intermediate",
+        "topic_zh": "邏輯思維：中階篇",
+        "description_en": "Strengthening logical thinking through Python rules—no coding experience needed! Focus on compound Boolean logic, elif decision trees, while-loop termination, and list filtering.",
+        "description_zh": "透過 Python 規則強化進階邏輯推理——不需要會寫程式！聚焦複合布林條件（and / or）、elif 決策樹、while 迴圈終止與串列篩選邏輯。",
+        "url": "https://script.google.com/macros/s/AKfycbw_tGEzaOqSWrlb8POQHcwzOwC1yUExg5QfHClNg9NeuK22rXLmcqvZoozS3yCTzE6C/exec"
+    },
+        {
+        "subject": "python",
+        "topic_en": "Python Logic: Advanced",
+        "topic_zh": "邏輯思維：進階篇",
+        "description_en": "Mastering formal logical reasoning through Python—no syntax memorization needed! Focus on De Morgan's laws, nested invariants, return vs. scope, edge cases, and shared references.",
+        "description_zh": "透過 Python 精進形式邏輯與演算法推理——無須背誦語法！聚焦笛摩根定律、巢狀迴圈不變量、return 與作用域、極端邊界反例與共用參考。",
+        "url": "https://script.google.com/macros/s/AKfycbyEJRncmlSZL0bUojo__H9tNaqFHF1KSBcdAGa_pLnv2JAXSF8G2T0pIHZsIH9qPhNI/exec"
+    }
+]
